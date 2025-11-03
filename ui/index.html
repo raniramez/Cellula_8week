@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Chat with Your Context</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji','Segoe UI Emoji'; margin: 2rem; }
+      code { background: #f4f4f4; padding: 2px 4px; border-radius: 4px; }
+      .card { border: 1px solid #eee; border-radius: 12px; padding: 1rem 1.25rem; margin-bottom: 1rem; }
+    </style>
+  </head>
+  <body>
+    <h1>Chat with Your Context</h1>
+    <div class="card">
+      <p>This project exposes a FastAPI endpoint at <code>POST /chat</code>.</p>
+      <p>Use a REST client (VS Code REST Client, Thunder Client, Insomnia, curl) to send:</p>
+      <pre>
+POST http://127.0.0.1:8000/chat
+Content-Type: application/json
+
+{
+  "message": "Explain attention mechanisms in transformers using a short example.",
+  "mode": "pipeline",
+  "return_logs": true
+}
+      </pre>
+      <p>See <code>README.md</code> for full setup.</p>
+    </div>
+  </body>
+</html>

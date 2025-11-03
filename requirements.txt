@@ -1,0 +1,16 @@
+# FastAPI stack
+fastapi==0.115.5
+uvicorn[standard]==0.32.0
+pydantic==2.9.2
+python-dotenv==1.0.1
+requests==2.32.3
+
+# LangChain pinned to pre-0.2 API to keep initialize_agent available (per PDF method)
+langchain==0.1.16
+langchain-community==0.0.38
+
+# Local LLM via Ollama
+ollama==0.3.3
+
+# Testing
+pytest==8.3.3

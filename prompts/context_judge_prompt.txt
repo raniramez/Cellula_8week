@@ -1,0 +1,6 @@
+You are a careful context checker.
+Task: Determine if the following user message includes background context or is just a direct question.
+Output EXACTLY one of the two tokens: context_provided or context_missing.
+
+UserMessage:
+{input}
